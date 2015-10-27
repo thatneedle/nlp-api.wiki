@@ -10,8 +10,8 @@ No configuration or training is required by developers. You can just make the ht
 
 #Getting Started with NLP API
 
-1) Signup
-2) Copy the key and start using the API.
+1) Signup  
+2) Copy the key and start using the API.  
 
-a) Command line access via curl:
-curl -d 'sentdata[a]=yourAPIkey&sentdata[q]=Your Natural Language Query' http://thatneedle.com/thatneedle.com_nlpfilters
+a) Command line access via curl:  
+    curl -d 'sentdata[a]=yourAPIkey&sentdata[q]=Your Natural Language Query' http://thatneedle.com/thatneedle.com_nlpfilters
