@@ -8,11 +8,15 @@ The output is neatly categorized into a heirarchy.
 
 No configuration or training is required by developers. You can just make the http call and reap the benefits of clear NLP.
 
-#Getting Started with NLP API
+##Getting Started with NLP API
 
 1) Signup  for the API [here](http://www.thatneedle.com/signup)
-2) Copy the key and start using the API.  
+2) Copy the key and start using the API.
+  
+  
+You need to make a post call to (http://thatneedle.com/thatneedle.com_nlpfilters) with the following 2 parameters:   
 
+##Examples
 a) Command line access via curl:  
  
       curl -d 'sentdata[a]=yourAPIkey&sentdata[q]=Your Natural Language Query' http://thatneedle.com/thatneedle.com_nlpfilters
