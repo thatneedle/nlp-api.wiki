@@ -10,7 +10,7 @@ No configuration or training is required by developers. You can just make the ht
 
 #Getting Started with NLP API
 
-1) Signup  
+1) Signup  for the API [here](http://www.thatneedle.com/signup)
 2) Copy the key and start using the API.  
 
 a) Command line access via curl:  
