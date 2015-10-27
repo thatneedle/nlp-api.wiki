@@ -14,4 +14,5 @@ No configuration or training is required by developers. You can just make the ht
 2) Copy the key and start using the API.  
 
 a) Command line access via curl:  
-    curl -d 'sentdata[a]=yourAPIkey&sentdata[q]=Your Natural Language Query' http://thatneedle.com/thatneedle.com_nlpfilters
+ 
+      curl -d 'sentdata[a]=yourAPIkey&sentdata[q]=Your Natural Language Query' http://thatneedle.com/thatneedle.com_nlpfilters
