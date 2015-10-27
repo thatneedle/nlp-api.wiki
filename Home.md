@@ -14,7 +14,7 @@ No configuration or training is required by developers. You can just make the ht
 2) Copy the key and start using the API.
   
   
-You need to make a post call to (http://thatneedle.com/thatneedle.com_nlpfilters) with the following 2 parameters:   
+You need to make a POST call to (http://thatneedle.com/thatneedle.com_nlpfilters) with the following 2 parameters:   
 
 ##Examples
 a) Command line access via curl:  
