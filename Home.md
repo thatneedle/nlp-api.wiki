@@ -27,5 +27,8 @@ a) Command line access via curl:
  
       curl -d 'sentdata[a]=yourAPIkey&sentdata[q]=Your Natural Language Query' http://thatneedle.com/thatneedle.com_nlpfilters
 
-## Sample output
-      {"item": "phone", "other_attr": ["red"], "ram": ["2 gb"]}
+## Sample output  
+The output of the natural language query is neatly organized into an appropriate heirarchy and formatted into a json string. For example:  
+
+      {"item": "phone", "other_attr": ["red"], "ram": ["2 gb"]}  
+
