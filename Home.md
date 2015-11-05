@@ -20,3 +20,6 @@ You need to make a POST call to (http://thatneedle.com/thatneedle.com_nlpfilters
 a) Command line access via curl:  
  
       curl -d 'sentdata[a]=yourAPIkey&sentdata[q]=Your Natural Language Query' http://thatneedle.com/thatneedle.com_nlpfilters
+
+## Sample output
+      {"item": "phone", "other_attr": ["red"], "ram": ["2 gb"]}
