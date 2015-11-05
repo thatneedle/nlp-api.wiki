@@ -17,7 +17,8 @@ No configuration or training is required by developers. You can just make the ht
   
   
 You need to make a POST call to (http://thatneedle.com/thatneedle.com_nlpfilters) with the following 2 parameters:   
-
+      sentdata[a]=yourAPIkey
+      sentdata[q]=Your Natural Language Query'
 ##Examples
 a) Command line access via curl:  
  
