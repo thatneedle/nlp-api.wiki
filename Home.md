@@ -11,6 +11,7 @@ ThatNeedle NLP API can serve as an ideal tool for big data scientists, data arch
 
 
 
+You don't have to deal with setting up expensive backend for CNN, RNN , Hadoop etc. It is handled neatly and quickly in the cloud.
 No configuration or training is required by developers. You can just make the http call and reap the benefits of clear NLP.
 
 ##Getting Started with NLP API
