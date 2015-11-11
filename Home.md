@@ -7,7 +7,7 @@ The output is neatly categorized into a heirarchy.  It goes much deeper than the
 
 Deep learning NLP is just an API call away!
 
-ThatNeedle NLP API can serve as an ideal tool for big data scientists, data architects, semantic search solution providers, realtime natural language processing, large scale NLP etc
+ThatNeedle NLP API can serve as an ideal cloud based tool for big data scientists, data architects, semantic search solution providers, realtime natural language processing, large scale NLP etc
 
 
 
