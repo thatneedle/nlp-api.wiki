@@ -1,7 +1,8 @@
 # NLP API for retail - Documentation.
 
 
-ThatNeedle cloud based API for retail is accurate and fast natural language processing API for retail.
+ThatNeedle cloud based API an is accurate and fast natural language processing API for retail.
+It takes in an unstructured text query and gives you neatly structured data (in json).
 It is capable of recognizing thousands of popular brands, retail items, their attributes. 
 The output is neatly categorized into a heirarchy.  It goes much deeper than the usual  NER (named entity recognition)/entity extraction, WSD (word sense disambiguation), categorization, tagging, classification etc. And no extra training or NLP niche knowledge is required.  
 
