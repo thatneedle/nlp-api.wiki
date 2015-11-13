@@ -36,3 +36,7 @@ a) Command line access via curl:
 The output of the natural language query is neatly organized into an appropriate hierarchy and formatted into a json string. For example:  the query "red phone with 2gb ram"
 
       {"item": "phone", "other_attr": ["red"], "ram": ["2 gb"]}  
+
+
+##Authentication
+Authenticate your account when using the API by including your secret API key in the request. You can find your API key in the developer dashboard. Do not share your secret API keys. 
